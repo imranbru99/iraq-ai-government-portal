@@ -1,0 +1,614 @@
+{
+  "name": "Iraq",
+  "slug": "iraq",
+  "iso2": "IQ",
+  "accent": "#CE1126",
+  "capital": "Baghdad",
+  "officialName": "Republic of Iraq",
+  "tagline": "Baghdad Council of Ministers desks for health, ration, and power files",
+  "population": "≈46 million",
+  "departmentsOnline": 9,
+  "languages": [
+    "Arabic",
+    "Kurdish"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "Health and education requests named for the Baghdad ministries, not a generic clinic script",
+    "Civil-status and ration questions pointed at Interior and Trade counters",
+    "Governorate, qada, and nahiya routing for Basra, Nineveh, and the Kurdistan Region"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "interior",
+    "finance",
+    "oil",
+    "electricity"
+  ],
+  "nationalFocus": "Routing health cards, civil-status identity, electricity complaints, and school files to the Iraqi ministry that actually holds them.",
+  "geo": {
+    "levels": [
+      "Governorate",
+      "District",
+      "Subdistrict"
+    ],
+    "regions": [
+      {
+        "name": "Baghdad",
+        "districts": [
+          {
+            "name": "Karkh",
+            "areas": [
+              "Mansour",
+              "Harthiya",
+              "Kadhimiya"
+            ]
+          },
+          {
+            "name": "Rusafa",
+            "areas": [
+              "Karrada",
+              "Sadr City",
+              "Adhamiyah"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Basra",
+        "districts": [
+          {
+            "name": "Basra",
+            "areas": [
+              "Ashar",
+              "Bratha",
+              "Jubaila"
+            ]
+          },
+          {
+            "name": "Zubair",
+            "areas": [
+              "Safwan",
+              "Umm Qasr",
+              "Khor Al-Zubair"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nineveh",
+        "districts": [
+          {
+            "name": "Mosul",
+            "areas": [
+              "Dawasa",
+              "Ras Al-Jada",
+              "Nabi Yunus"
+            ]
+          },
+          {
+            "name": "Tal Afar",
+            "areas": [
+              "Ayadiyah",
+              "Muhalabiyah",
+              "City Center"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Erbil",
+        "districts": [
+          {
+            "name": "Erbil",
+            "areas": [
+              "Ankawa",
+              "Ainkawa Road",
+              "Citadel"
+            ]
+          },
+          {
+            "name": "Soran",
+            "areas": [
+              "Diana",
+              "Rawanduz",
+              "Khalifan"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Najaf",
+        "districts": [
+          {
+            "name": "Najaf",
+            "areas": [
+              "Old City",
+              "Kufa Road",
+              "Wadi Al-Salam"
+            ]
+          },
+          {
+            "name": "Kufa",
+            "areas": [
+              "Al-Sadr",
+              "Al-Jami",
+              "Friday Mosque"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Anbar",
+        "districts": [
+          {
+            "name": "Ramadi",
+            "areas": [
+              "Al-Thubbat",
+              "Al-Tameem",
+              "City Center"
+            ]
+          },
+          {
+            "name": "Fallujah",
+            "areas": [
+              "Nazzal",
+              "Shuhada",
+              "Jolan"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Federal parliamentary republic. The Council of Representatives elects the president, who appoints the prime minister to form the Council of Ministers.",
+  "executive": "Prime Minister Ali al-Zaidi has led the Council of Ministers since 14 May 2026, with President Nizar Amidi as head of state. Interior, finance, oil, health, and education ministers were seated in May and October 2026. Verified 2 December 2026 from the current Council of Ministers list.",
+  "repoDescription": "Iraq citizen desk for the Baghdad Council of Ministers, including the Ministry of Health, the Ministry of Education, and the oil and electricity counters residents use.",
+  "sources": [
+    "https://cabinet.iq/",
+    "https://en.wikipedia.org/wiki/Cabinet_of_Iraq"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "Stethoscope",
+      "description": "The Ministry of Health runs public hospitals, primary health centers, and medicine supply for residents of the federal governorates.",
+      "services": [
+        {
+          "name": "Public hospital file",
+          "description": "Patients open or update a treatment file at a ministry hospital or primary health center Residents of Iraq file this with Ministry of Health."
+        },
+        {
+          "name": "Medicine shortage report",
+          "description": "Clinics report a missing essential medicine to the health directorate supply desk Residents of Iraq file this with Ministry of Health."
+        },
+        {
+          "name": "Birth notification for the health record",
+          "description": "A hospital issues the birth notification that civil status later turns into an identity record Residents of Iraq file this with Ministry of Health."
+        }
+      ],
+      "commonIssues": [
+        "In Iraq, which counter accepts Public hospital file when the applicant lives outside the main city",
+        "A Medicine shortage report file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Birth notification for the health record after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Public hospital file packet, matching the civil identity record.",
+        "Scan Medicine shortage report supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Public hospital file",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Patients open or update a treatment file at a ministry hospital or primary health center Residents of Iraq file this with Ministry of Health."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Public hospital file form must match the identity document Iraq already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Public hospital file at Ministry of Health and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education",
+      "icon": "GraduationCap",
+      "description": "The Ministry of Education runs government schools, examinations, and teacher placement for the federal school system.",
+      "services": [
+        {
+          "name": "Government school place",
+          "description": "Parents request a place in a government school through the education directorate Residents of Iraq file this with Ministry of Education."
+        },
+        {
+          "name": "Exam result extract",
+          "description": "Pupils request a certified copy of a ministerial examination result Residents of Iraq file this with Ministry of Education."
+        },
+        {
+          "name": "School transfer between directorates",
+          "description": "A family moving governorates asks the education directorate to move the school file Residents of Iraq file this with Ministry of Education."
+        }
+      ],
+      "commonIssues": [
+        "In Iraq, which counter accepts Government school place when the applicant lives outside the main city",
+        "A Exam result extract file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on School transfer between directorates after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Government school place packet, matching the civil identity record.",
+        "Scan Exam result extract supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Government school place",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents request a place in a government school through the education directorate Residents of Iraq file this with Ministry of Education."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Government school place form must match the identity document Iraq already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Government school place at Ministry of Education and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "interior",
+      "name": "Ministry of Interior",
+      "icon": "Shield",
+      "description": "The Ministry of Interior keeps civil status records, the national identity card, and the local police administration that residents meet first.",
+      "services": [
+        {
+          "name": "National identity card",
+          "description": "Civil status issues or replaces the national identity card Residents of Iraq file this with Ministry of Interior."
+        },
+        {
+          "name": "Civil status extract",
+          "description": "Residents request a civil status extract for marriage, school, or a pension file Residents of Iraq file this with Ministry of Interior."
+        },
+        {
+          "name": "Residence confirmation",
+          "description": "A local police station confirms residence inside the governorate when another ministry asks Residents of Iraq file this with Ministry of Interior."
+        }
+      ],
+      "commonIssues": [
+        "In Iraq, which counter accepts National identity card when the applicant lives outside the main city",
+        "A Civil status extract file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Residence confirmation after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the National identity card packet, matching the civil identity record.",
+        "Scan Civil status extract supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "National identity card",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Civil status issues or replaces the national identity card Residents of Iraq file this with Ministry of Interior."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the National identity card form must match the identity document Iraq already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge National identity card at Ministry of Interior and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "The Ministry of Finance handles the federal budget, customs revenue, and the tax and salary channels that public employees and traders use.",
+      "services": [
+        {
+          "name": "Tax registration for a business",
+          "description": "A trader opens a tax file with the finance authority before customs or contracting work Residents of Iraq file this with Ministry of Finance."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Importers file the customs declaration required at ports such as Umm Qasr Residents of Iraq file this with Ministry of Finance."
+        },
+        {
+          "name": "Public salary inquiry",
+          "description": "A public employee asks which finance channel holds a delayed salary Residents of Iraq file this with Ministry of Finance."
+        }
+      ],
+      "commonIssues": [
+        "In Iraq, which counter accepts Tax registration for a business when the applicant lives outside the main city",
+        "A Customs declaration file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Public salary inquiry after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Tax registration for a business packet, matching the civil identity record.",
+        "Scan Customs declaration supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Tax registration for a business",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A trader opens a tax file with the finance authority before customs or contracting work Residents of Iraq file this with Ministry of Finance."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Tax registration for a business form must match the identity document Iraq already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Tax registration for a business at Ministry of Finance and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "oil",
+      "name": "Ministry of Oil",
+      "icon": "Factory",
+      "description": "The Ministry of Oil oversees crude production, refining, and the fuel distribution companies that supply governorate depots.",
+      "services": [
+        {
+          "name": "Fuel station supply complaint",
+          "description": "A district reports that the assigned fuel allocation did not reach the local station Residents of Iraq file this with Ministry of Oil."
+        },
+        {
+          "name": "Oil-products license for a distributor",
+          "description": "A distributor applies for the license to move fuel from a ministry depot Residents of Iraq file this with Ministry of Oil."
+        },
+        {
+          "name": "Refined-product price notice",
+          "description": "Residents check the official product notice before disputing a station price Residents of Iraq file this with Ministry of Oil."
+        }
+      ],
+      "commonIssues": [
+        "In Iraq, which counter accepts Fuel station supply complaint when the applicant lives outside the main city",
+        "A Oil-products license for a distributor file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Refined-product price notice after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Fuel station supply complaint packet, matching the civil identity record.",
+        "Scan Oil-products license for a distributor supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Fuel station supply complaint",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A district reports that the assigned fuel allocation did not reach the local station Residents of Iraq file this with Ministry of Oil."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Fuel station supply complaint form must match the identity document Iraq already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Fuel station supply complaint at Ministry of Oil and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "electricity",
+      "name": "Ministry of Electricity",
+      "icon": "Zap",
+      "description": "The Ministry of Electricity runs generation, transmission, and the distribution companies that bill households and schedule load.",
+      "services": [
+        {
+          "name": "New power connection",
+          "description": "A household asks the distribution company for a metered connection Residents of Iraq file this with Ministry of Electricity."
+        },
+        {
+          "name": "Load-shedding schedule",
+          "description": "Residents check the published feeder schedule for their district Residents of Iraq file this with Ministry of Electricity."
+        },
+        {
+          "name": "Bill dispute",
+          "description": "A subscriber challenges a distribution-company bill with the meter reading attached Residents of Iraq file this with Ministry of Electricity."
+        }
+      ],
+      "commonIssues": [
+        "In Iraq, which counter accepts New power connection when the applicant lives outside the main city",
+        "A Load-shedding schedule file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Bill dispute after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the New power connection packet, matching the civil identity record.",
+        "Scan Load-shedding schedule supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "New power connection",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A household asks the distribution company for a metered connection Residents of Iraq file this with Ministry of Electricity."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the New power connection form must match the identity document Iraq already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge New power connection at Ministry of Electricity and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "labour-social-affairs",
+      "name": "Ministry of Labour and Social Affairs",
+      "icon": "HandHeart",
+      "description": "Labour and Social Affairs handles social protection payments, workplace inspections, and support for displaced families when that desk is staffed.",
+      "services": [
+        {
+          "name": "Social protection registration",
+          "description": "A low-income household registers for the social protection payment Residents of Iraq file this with Ministry of Labour and Social Affairs."
+        },
+        {
+          "name": "Work injury notice",
+          "description": "A worker files a workplace injury notice with the labour office Residents of Iraq file this with Ministry of Labour and Social Affairs."
+        },
+        {
+          "name": "Displaced-family support intake",
+          "description": "A displaced household asks which social affairs office is accepting new files Residents of Iraq file this with Ministry of Labour and Social Affairs."
+        }
+      ],
+      "commonIssues": [
+        "In Iraq, which counter accepts Social protection registration when the applicant lives outside the main city",
+        "A Work injury notice file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Displaced-family support intake after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Social protection registration packet, matching the civil identity record.",
+        "Scan Work injury notice supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Social protection registration",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A low-income household registers for the social protection payment Residents of Iraq file this with Ministry of Labour and Social Affairs."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Social protection registration form must match the identity document Iraq already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Social protection registration at Ministry of Labour and Social Affairs and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "construction-housing",
+      "name": "Ministry of Construction, Housing, Municipalities and Public Works",
+      "icon": "Building2",
+      "description": "This ministry covers public housing, municipal services, and public works projects that governorates and municipalities deliver.",
+      "services": [
+        {
+          "name": "Municipal service complaint",
+          "description": "Residents lodge a water, sewage, or road complaint with the municipal desk Residents of Iraq file this with Ministry of Construction, Housing, Municipalities and Public Works."
+        },
+        {
+          "name": "Housing project application",
+          "description": "Eligible households apply to a public housing project announced by the ministry Residents of Iraq file this with Ministry of Construction, Housing, Municipalities and Public Works."
+        },
+        {
+          "name": "Building permit pack",
+          "description": "An owner assembles the municipal permit pack before construction starts Residents of Iraq file this with Ministry of Construction, Housing, Municipalities and Public Works."
+        }
+      ],
+      "commonIssues": [
+        "In Iraq, which counter accepts Municipal service complaint when the applicant lives outside the main city",
+        "A Housing project application file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Building permit pack after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Municipal service complaint packet, matching the civil identity record.",
+        "Scan Housing project application supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Municipal service complaint",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Residents lodge a water, sewage, or road complaint with the municipal desk Residents of Iraq file this with Ministry of Construction, Housing, Municipalities and Public Works."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Municipal service complaint form must match the identity document Iraq already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Municipal service complaint at Ministry of Construction, Housing, Municipalities and Public Works and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "higher-education",
+      "name": "Ministry of Higher Education and Scientific Research",
+      "icon": "University",
+      "description": "Higher Education and Scientific Research admits students to public universities and authenticates degrees.",
+      "services": [
+        {
+          "name": "Central admission result",
+          "description": "Secondary graduates follow the central admission channel into a public university Residents of Iraq file this with Ministry of Higher Education and Scientific Research."
+        },
+        {
+          "name": "Degree authentication",
+          "description": "Graduates authenticate a degree for work or study abroad Residents of Iraq file this with Ministry of Higher Education and Scientific Research."
+        },
+        {
+          "name": "Postgraduate seat",
+          "description": "Applicants file for a postgraduate seat at a public university Residents of Iraq file this with Ministry of Higher Education and Scientific Research."
+        }
+      ],
+      "commonIssues": [
+        "In Iraq, which counter accepts Central admission result when the applicant lives outside the main city",
+        "A Degree authentication file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Postgraduate seat after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Central admission result packet, matching the civil identity record.",
+        "Scan Degree authentication supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Central admission result",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Secondary graduates follow the central admission channel into a public university Residents of Iraq file this with Ministry of Higher Education and Scientific Research."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Central admission result form must match the identity document Iraq already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Central admission result at Ministry of Higher Education and Scientific Research and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
